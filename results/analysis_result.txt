@@ -1,0 +1,15 @@
+Graph: 7 nodes, 7 edges
+
+=== Strongly Connected Components ===
+Component 1: [0, 2, 1]
+Component 2: [3]
+Component 3: [4]
+Component 4: [5]
+Component 5: [6]
+
+=== Topological Order ===
+[0, 1, 2, 3, 4]
+
+=== Notes ===
+Data generated and analyzed automatically.
+
